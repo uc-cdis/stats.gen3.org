@@ -30,8 +30,8 @@ const instances = {
         "dictionary_endpoint": "https://nci-crdc.datacommons.io/api/v0/submission/_dictionary/_all",
         "file_stats_endpoint": "https://nci-crdc.datacommons.io/index/_stats",
         "subject_stats_endpoint": "https://api.gdc.cancer.gov/projects?facets=summary.case_count",
-        "file_count": 72918704,
-        "total_file_size": 20087853587624329,
+        "file_count": 72928446,
+        "total_file_size": 20087853894814594,
         "subject_count": 50571
     },
     "icgc": {
