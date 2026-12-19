@@ -30,8 +30,8 @@ const instances = {
         "dictionary_endpoint": "https://nci-crdc.datacommons.io/api/v0/submission/_dictionary/_all",
         "file_stats_endpoint": "https://nci-crdc.datacommons.io/index/_stats",
         "subject_stats_endpoint": "https://api.gdc.cancer.gov/projects?facets=summary.case_count",
-        "file_count": 73192502,
-        "total_file_size": 20090742437591637,
+        "file_count": 73197602,
+        "total_file_size": 20095089046728218,
         "subject_count": 50571
     },
     "icgc": {
@@ -100,9 +100,9 @@ const instances = {
         "dictionary_endpoint": "https://gen3.biodatacatalyst.nhlbi.nih.gov/api/v0/submission/_dictionary/_all",
         "file_stats_endpoint": "https://gen3.biodatacatalyst.nhlbi.nih.gov/index/_stats",
         "subject_stats_endpoint": "https://gen3.biodatacatalyst.nhlbi.nih.gov/api/search/datasets?nodes=subject",
-        "file_count": 2886151,
-        "total_file_size": 5093070745235406,
-        "subject_count": 3072244
+        "file_count": 2929555,
+        "total_file_size": 5095852709264184,
+        "subject_count": 3115858
     },
     "va": {
         "logo_link": "https://va.data-commons.org/",
@@ -116,8 +116,8 @@ const instances = {
         "logo_link": "https://vpodc.data-commons.org",
         "dictionary_endpoint": "https://vpodc.data-commons.org/api/v0/submission/_dictionary/_all",
         "file_stats_endpoint": "https://vpodc.data-commons.org/index/_stats",
-        "file_count": 574983,
-        "total_file_size": 5379672177880,
+        "file_count": 574984,
+        "total_file_size": 5379672537307,
         "subject_count": 163695
     }
 }
