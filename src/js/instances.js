@@ -66,8 +66,8 @@ const instances = {
         "dictionary_endpoint": "https://data.midrc.org/api/v0/submission/_dictionary/_all",
         "file_stats_endpoint": "https://data.midrc.org/index/_stats",
         "subject_stats_endpoint": "https://data.midrc.org/api/search/datasets?nodes=case",
-        "file_count": 658432,
-        "total_file_size": 12565160342049,
+        "file_count": 658427,
+        "total_file_size": 12538688000881,
         "subject_count": 89599
     },
     "g3dh": {
